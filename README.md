@@ -23,6 +23,7 @@ Aplicación web orientada a la creación, asignación, presentación, calificaci
 | Documento | Descripción |
 | :--- | :--- |
 | **[SRS Maestro (`docs/srs.md`)](./docs/srs.md)** | Especificación completa (v1.1): problema, usuarios, `RF`/`RNF`/`RN`, historias de usuario, arquitectura, diseño de API REST (Cloud Functions), seguridad, plan de pruebas y cronograma de 4 semanas. |
+| **[Product Backlog y Sprint Backlog (`docs/backlog.md`)](./docs/backlog.md)** | Backlog priorizado (`PB-01`–`PB-22`) y plan de tareas por Sprint (Semanas 1 a 4) con Definition of Done. |
 | **[Modelo Entidad-Relación y Firestore](./docs/diagramas/modelo-entidad-relacion.md)** | Diagrama ER (Mermaid), cardinalidades y mapeo físico a las 9 colecciones de Cloud Firestore. |
 | **[Diagrama de Casos de Uso (UML)](./docs/diagramas/casos-de-uso.md)** | Diagrama UML por actor (Administrador, Docente, Estudiante) y especificación de casos de uso. |
 | **[Diagrama de Clases (UML)](./docs/diagramas/diagrama-clases.md)** | Diagrama UML del dominio con atributos, métodos clave y reglas de encapsulamiento. |
@@ -40,6 +41,7 @@ EVALUACIONES/
 ├── .gitignore                                 # Reglas para React, Firebase, secretos y Office
 ├── docs/                                      # Documentación técnica (Semana 1 y actualización continua)
 │   ├── srs.md                                 # Fuente única de verdad del SRS
+│   ├── backlog.md                             # Product Backlog (PB-01..PB-22) y Sprint Backlog (4 semanas)
 │   ├── bitacora-ia.md                         # Registro de prompts y uso responsable de IA
 │   ├── diagramas/
 │   │   ├── modelo-entidad-relacion.md         # MER + mapeo a Cloud Firestore
