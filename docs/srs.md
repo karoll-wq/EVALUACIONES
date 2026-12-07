@@ -276,6 +276,8 @@ Aplicación web responsiva desarrollada con **React** en el frontend y **Firebas
 
 ## 6. Historias de usuario y Product Backlog (HU)
 
+> El **Product Backlog detallado (`PB-01`–`PB-22`)** y el **Sprint Backlog por semana (Sprints 1–4)** se encuentran en **[docs/backlog.md](./backlog.md)**.
+
 ### 6.1 Matriz de trazabilidad (alineada al plan de 4 semanas)
 
 | ID | Historia de usuario | Rol | Módulo | Prioridad | Semana | RF / RN asociados |
