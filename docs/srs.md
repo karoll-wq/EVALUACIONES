@@ -1,15 +1,15 @@
 # ESPECIFICACIÓN DE REQUISITOS DE SOFTWARE (SRS)
 ## PLATAFORMA DE EVALUACIONES EN LÍNEA
 
-**Proyecto:** 9. Plataforma de Evaluaciones en Línea *(Proyecto individual ADSO — 4 semanas)*  
+**Proyecto:** Plataforma de Evaluaciones en Línea  
 **Versión:** 1.1 — Alineado al cronograma de 4 semanas y alcance MVP  
 **Tecnologías:** React (JavaScript/JSX, CSS) y Firebase (Authentication, Cloud Firestore, Cloud Functions HTTP/REST, Hosting)  
 **Arquitectura:** Monolito modular organizado por dominios  
 **Prototipo oficial (Stitch):** https://stitch.google.com/projects/5547589143114240152  
-**Autor(a):** [Nombre del aprendiz]  
+**Autor(a):** Karoll Nikol Coronado Bermeo  
 **Institución:** SENA — Análisis y Desarrollo de Software (ADSO)  
-**Instructor(a):** [Nombre del instructor]  
-**Fecha:** Diciembre de 2026
+**Instructor(a):** Javier Unbertor Pinto
+**Fecha:** 7 Diciembre de 2026
 
 ---
 
