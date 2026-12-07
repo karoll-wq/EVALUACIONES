@@ -5,10 +5,11 @@
 **Versión:** 1.1 — Alineado al cronograma de 4 semanas y alcance MVP  
 **Tecnologías:** React (JavaScript/JSX, CSS) y Firebase (Authentication, Cloud Firestore, Cloud Functions HTTP/REST, Hosting)  
 **Arquitectura:** Monolito modular organizado por dominios  
-**Prototipo oficial (Stitch):** https://stitch.google.com/projects/5547589143114240152  
+**Repositorio oficial (GitHub):** https://github.com/karoll-wq/EVALUACIONES.git  
+**Mockups / Prototipo oficial (Stitch):** https://stitch.google.com/projects/5547589143114240152  
 **Autor(a):** Karoll Nikol Coronado Bermeo  
 **Institución:** SENA — Análisis y Desarrollo de Software (ADSO)  
-**Instructor(a):** Javier Unbertor Pinto
+**Instructor(a):** Javier Humberto Pinto
 **Fecha:** 7 Diciembre de 2026
 
 ---
@@ -24,7 +25,8 @@
 | **Tecnologías** | React, JavaScript/JSX, CSS, Firebase (Auth, Firestore, Cloud Functions, Hosting) |
 | **Arquitectura** | Monolito modular organizado por dominios |
 | **Licencia prevista** | Propietaria gratuita de uso (freeware), código cerrado |
-| **Prototipo UI** | [Stitch — Plataforma de Evaluaciones](https://stitch.google.com/projects/5547589143114240152) |
+| **Repositorio (GitHub)** | [https://github.com/karoll-wq/EVALUACIONES.git](https://github.com/karoll-wq/EVALUACIONES.git) |
+| **Mockups / Prototipo UI (Stitch)** | [https://stitch.google.com/projects/5547589143114240152](https://stitch.google.com/projects/5547589143114240152) |
 
 ---
 
@@ -454,6 +456,7 @@ Alineado al cronograma oficial de 1 mes (proyecto individual ADSO):
 ---
 
 ## 16. Implementación, control de versiones y operación
+- **Repositorio GitHub:** [https://github.com/karoll-wq/EVALUACIONES.git](https://github.com/karoll-wq/EVALUACIONES.git)
 - **Ramas Git:** `main` (estable/despliegue), `develop` (integración) y `feature/<modulo>` o `docs/<tema>`.
 - **Despliegue:** Firebase Hosting + Cloud Functions con secretos fuera del repositorio (`.env` en `.gitignore`).
 - **Uso responsable de IA:** Todo el código y documentación generados con apoyo de IA son revisados, comprendidos y registrados en [docs/bitacora-ia.md](./bitacora-ia.md).
